@@ -1,0 +1,47 @@
+{
+  "validation_date": "2026-12-04",
+  "source_repository_commit": "6b69cbc2b39477409d60e1abc13457c6067a7021",
+  "environment": "new Conda prefix with the declared package versions",
+  "package_installation": "Conda packages and compatible pip wheel cache",
+  "python_version": "3.8.20",
+  "packages": {
+    "numpy": "1.19.2",
+    "pandas": "1.2.4",
+    "scipy": "1.6.3",
+    "scikit-learn": "0.24.2",
+    "torch": "1.7.1",
+    "geopandas": "0.9.0",
+    "pyproj": "3.0.1",
+    "shapely": "1.8.5.post1",
+    "notebook": "6.5.7",
+    "ipykernel": "6.29.5",
+    "nbclient": "0.10.0",
+    "nbformat": "5.10.4",
+    "jupyter-client": "7.4.9"
+  },
+  "conda_runtime": {
+    "intel-openmp": "2021.4.0",
+    "mkl": "2021.4.0"
+  },
+  "code_cells_executed": 8,
+  "cell_errors": 0,
+  "interactive_notebook_initialization": "passed",
+  "pip_check": "No broken requirements found",
+  "prediction": {
+    "model": "DeepGravity",
+    "weights": "New York pretrained checkpoint transferred to Hangzhou",
+    "checkpoint_sha256": "6d4c78854e98e602f5da4f48d3f6ed27beb186a75382d95723cd1e659e01ba2a",
+    "python_version": "3.8.20",
+    "torch_version": "1.7.1",
+    "device": "cpu",
+    "origins": 191,
+    "destinations": 191,
+    "od_probability_rows": 36481,
+    "model_input_width": 39,
+    "observed_hangzhou_od_rows": 0,
+    "probability_sum_min": 0.9999997674398184,
+    "probability_sum_max": 1.0000001920267867,
+    "probability_checks_passed": true,
+    "reference_max_absolute_difference": 5.364418030340268e-07
+  }
+}
